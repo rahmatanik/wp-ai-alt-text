@@ -1,0 +1,8 @@
+{
+  "name": "rahmatanik/wp-ai-alt-text",
+  "description": "WordPress plugin: AI-generated alt text via OpenAI-compatible vision models",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": { "php": ">=8.0" },
+  "scripts": { "test": "php tests/run.php" }
+}
